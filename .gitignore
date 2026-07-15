@@ -1,0 +1,4 @@
+node_modules/
+explorations/
+.env.example
+*.local

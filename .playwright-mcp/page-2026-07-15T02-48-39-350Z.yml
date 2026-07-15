@@ -1,0 +1,38 @@
+- generic [active] [ref=f6e1]:
+  - generic [ref=f6e73]:
+    - generic [ref=f6e76]:
+      - paragraph [ref=f6e77]: Satu Akun untuk
+      - paragraph [ref=f6e79]: Sem
+    - generic [ref=f6e81]:
+      - link [ref=f6e83] [cursor=pointer]:
+        - /url: /?client_id=7i1m9m40f704bgfqoh81s83rml&redirect_uri=https://ads.sateklopo.com/&authorization_code=1396f822-20a5-4330-bdca-063efcfdcb1e&state=j0O5fFFoOzal8tO6DLIYKFjyp1yOnUXS
+      - generic [ref=f6e87]:
+        - generic [ref=f6e88]:
+          - img "IDN Connect Logo" [ref=f6e93]
+          - group [ref=f6e95]:
+            - generic [ref=f6e96]:
+              - textbox "Email/No. HP" [disabled] [ref=f6e97]:
+                - /placeholder: " "
+                - text: qatestingidn@gmail.com
+              - generic: Email/No. HP
+              - button "right-icon" [ref=f6e98] [cursor=pointer]
+          - button [ref=f6e101] [cursor=pointer]:
+            - paragraph [ref=f6e102]: Masuk dengan Password
+          - paragraph [ref=f6e105]: ATAU
+          - button [ref=f6e107] [cursor=pointer]:
+            - paragraph [ref=f6e108]: Kirim OTP
+        - generic [ref=f6e110] [cursor=pointer]:
+          - paragraph [ref=f6e114]: Satu Akun untuk Semua Ekosistem IDN
+          - paragraph [ref=f6e115]: Selengkapnya
+  - alert [ref=f6e69]: IDN Connect - Satu Akun Untuk Semua Ekosistem IDN
+  - generic:
+    - region "Notifications-top"
+    - region "Notifications-top-left"
+    - region "Notifications-top-right"
+    - region "Notifications-bottom-left"
+    - region "Notifications-bottom"
+    - region "Notifications-bottom-right"
+  - iframe [ref=f6e72]:
+    - generic [ref=f7e6]:
+      - text: protected by
+      - strong [ref=f7e7]: reCAPTCHA

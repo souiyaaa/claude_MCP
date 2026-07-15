@@ -1,0 +1,641 @@
+- generic [active] [ref=e1]:
+  - alert [ref=e2]
+  - generic [ref=e3]:
+    - navigation [ref=e4]:
+      - generic [ref=e6]:
+        - paragraph [ref=e8]: Penawaran Terbatas, Pasang Iklan Sekarang!
+        - paragraph [ref=e9]:
+          - generic [ref=e10]: "00 : 59 : 57"
+        - paragraph [ref=e11] [cursor=pointer]: Klaim Penawaran
+      - generic [ref=e13]:
+        - link [ref=e15] [cursor=pointer]:
+          - /url: /
+          - img "logo-idn" [ref=e16]
+        - generic [ref=e18]:
+          - list [ref=e19]:
+            - listitem [ref=e20] [cursor=pointer]:
+              - paragraph [ref=e21]: Iklan Artikel Promosi
+            - listitem [ref=e22] [cursor=pointer]:
+              - paragraph [ref=e23]: Harga
+            - listitem [ref=e24] [cursor=pointer]:
+              - paragraph [ref=e25]: Panduan Beriklan
+            - listitem [ref=e26] [cursor=pointer]:
+              - paragraph [ref=e27]: Produk Lainnya
+          - generic [ref=e28]:
+            - button [ref=e29] [cursor=pointer]:
+              - paragraph [ref=e30]: Jadi Mitra
+            - button "Masuk/Daftar" [ref=e31] [cursor=pointer]
+    - generic [ref=e34]:
+      - generic [ref=e36]:
+        - generic [ref=e37]:
+          - heading "Platform pasang iklan online di IDN Ads" [level=1] [ref=e38]
+          - heading "Pasang Iklan di IDN Ads, muncul di Google News dan media nasional" [level=2] [ref=e39]
+          - heading "Pasang Iklan di IDN Ads, langsung tampil di hasil pencarian AI" [level=2] [ref=e40]
+          - heading "Pasang Iklan di IDN Ads, dilihat 40 juta + pembaca aktif setiap harinya" [level=2] [ref=e41]
+          - heading "Pasang Iklan di IDN Ads, tayang selamanya dan bisa dipakai promosi kapan saja" [level=2] [ref=e42]
+        - generic [ref=e44]:
+          - generic [ref=e45]:
+            - generic [ref=e47]:
+              - text: Pasang iklan di IDN Ads,
+              - generic [ref=e48]: muncul di Google News dan media nasional
+            - generic [ref=e49]:
+              - button [ref=e50] [cursor=pointer]:
+                - paragraph [ref=e51]: Buat Iklan
+              - button [ref=e52] [cursor=pointer]:
+                - paragraph [ref=e53]: Lihat Harga
+            - generic [ref=e54]:
+              - paragraph [ref=e55]: Bisnis yang sudah merasakan hasil dari IDN Ads
+              - generic [ref=e59]:
+                - generic [ref=e61]:
+                  - img "testimoni-renyuk" [ref=e64] [cursor=pointer]
+                  - img "testimoni-ezy" [ref=e67] [cursor=pointer]
+                  - img "testimoni-raja-komen" [ref=e70] [cursor=pointer]
+                  - img "testimoni-onemachinery" [ref=e73] [cursor=pointer]
+                  - img "testimoni-degree-story" [ref=e76] [cursor=pointer]
+                  - img "testimoni-bca" [ref=e79] [cursor=pointer]
+                  - img "testimoni-samsung" [ref=e82] [cursor=pointer]
+                  - img "testimoni-toyota" [ref=e85] [cursor=pointer]
+                  - img "testimoni-dancow" [ref=e88] [cursor=pointer]
+                  - img "testimoni-dove" [ref=e91] [cursor=pointer]
+                  - img "testimoni-bengkelly" [ref=e94] [cursor=pointer]
+                  - img "testimoni-pawspace" [ref=e97] [cursor=pointer]
+                  - img "testimoni-paletas-wey" [ref=e100] [cursor=pointer]
+                  - img "testimoni-lovise" [ref=e103] [cursor=pointer]
+                  - img "testimoni-arif-furniture" [ref=e106] [cursor=pointer]
+                  - img "testimoni-primarasa" [ref=e109] [cursor=pointer]
+                  - img "testimoni-dobah" [ref=e112] [cursor=pointer]
+                - generic [ref=e113]:
+                  - img "testimoni-renyuk" [ref=e116] [cursor=pointer]
+                  - img "testimoni-ezy" [ref=e119] [cursor=pointer]
+                  - img "testimoni-raja-komen" [ref=e122] [cursor=pointer]
+                  - img "testimoni-onemachinery" [ref=e125] [cursor=pointer]
+                  - img "testimoni-degree-story" [ref=e128] [cursor=pointer]
+                  - img "testimoni-bca" [ref=e131] [cursor=pointer]
+                  - img "testimoni-samsung" [ref=e134] [cursor=pointer]
+                  - img "testimoni-toyota" [ref=e137] [cursor=pointer]
+                  - img "testimoni-dancow" [ref=e140] [cursor=pointer]
+                  - img "testimoni-dove" [ref=e143] [cursor=pointer]
+                  - img "testimoni-bengkelly" [ref=e146] [cursor=pointer]
+                  - img "testimoni-pawspace" [ref=e149] [cursor=pointer]
+                  - img "testimoni-paletas-wey" [ref=e152] [cursor=pointer]
+                  - img "testimoni-lovise" [ref=e155] [cursor=pointer]
+                  - img "testimoni-arif-furniture" [ref=e158] [cursor=pointer]
+                  - img "testimoni-primarasa" [ref=e161] [cursor=pointer]
+                  - img "testimoni-dobah" [ref=e164] [cursor=pointer]
+          - generic [ref=e166]:
+            - generic [ref=e174]:
+              - paragraph [ref=e180]: donat MRT blok M
+              - generic [ref=e189]:
+                - paragraph [ref=e191]: Semua
+                - paragraph [ref=e197]: Gambar
+                - paragraph [ref=e201]: Video
+                - paragraph [ref=e206]: Belanja
+                - paragraph [ref=e211]: Maps
+              - generic [ref=e212]:
+                - paragraph [ref=e217]: AI Overview
+                - paragraph [ref=e218]: Donat Bahagia (Dobah) kini hadir di Stasiun MRT Blok M, Jakarta, dengan konsep Dobah Lite (Lite Shop, Heavy Happiness) yang berlokasi strategis di dekat gate keluar.
+                - generic [ref=e219] [cursor=pointer]:
+                  - img "News Thumbnail" [ref=e222]
+                  - generic [ref=e223]:
+                    - generic [ref=e224]:
+                      - img "IDN Times Logo" [ref=e226]
+                      - paragraph [ref=e227]: IDN Times • Lokal Berdaya
+                    - paragraph [ref=e228]: Dobah Kini Hadir di MRT Blok M! Donat Bahagia Jadi...
+                    - paragraph [ref=e229]: 11 Okt 2025 — Pada grand opening tanggal 11-12...
+            - generic:
+              - generic:
+                - generic:
+                  - generic:
+                    - paragraph: ChatGPT
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - paragraph: Message ChatGPT
+            - generic:
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "IDN Times"
+                      - generic:
+                        - paragraph: 40.000.000+
+                        - paragraph: Pengguna Aktif
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "Yummy"
+                      - generic:
+                        - paragraph: 6.000.000+
+                        - paragraph: Pengguna Aktif
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "Duniaku"
+                      - generic:
+                        - paragraph: 6.000.000+
+                        - paragraph: Pengguna Aktif
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "Popbela"
+                      - generic:
+                        - paragraph: 9.000.000+
+                        - paragraph: Pengguna Aktif
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "Fortune"
+                      - generic:
+                        - paragraph: 1.500.000+
+                        - paragraph: Pengguna Aktif
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "GGWP"
+                      - generic:
+                        - paragraph: 1.000.000+
+                        - paragraph: Pengguna Aktif
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "Popmama"
+                      - generic:
+                        - paragraph: 11.000.000+
+                        - paragraph: Pengguna Aktif
+            - generic:
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "IDN Logo"
+                    - generic:
+                      - paragraph: IDN Ads
+                      - generic:
+                        - generic:
+                          - paragraph: Feed
+                        - generic:
+                          - paragraph: Public
+                  - generic:
+                    - paragraph: Paw Space, pet hotel, premium diliput sama berita! Yuk, percayakan anabul kesayanganmu ke Paw Space.
+                  - generic:
+                    - generic:
+                      - img "Dog Park Premium Bali Pet Hotel, Gromming, Pet Taxi, dan Cafe"
+                    - generic:
+                      - paragraph: BALI.IDNTIMES.COM
+                      - paragraph: Dog Park Premium Bali Pet Hotel, Gromming, Pet Taxi, dan Cafe
+                  - generic:
+                    - paragraph: Add to your post
+      - generic [ref=e239]:
+        - heading "Ribuan Iklan, Jutaan Tayangan, Hasil Nyata" [level=3] [ref=e240]
+        - generic [ref=e241]:
+          - heading "0 ribu + Total Iklan Dibuat" [level=3] [ref=e242]:
+            - generic [ref=e243]: 0 ribu +
+            - generic [ref=e244]: Total Iklan Dibuat
+          - heading "0 juta + Total Iklan Dilihat" [level=3] [ref=e245]:
+            - generic [ref=e246]: 0 juta +
+            - generic [ref=e247]: Total Iklan Dilihat
+          - heading "0 miliar + Pengunjung" [level=3] [ref=e248]:
+            - generic [ref=e249]: 0 miliar +
+            - generic [ref=e250]: Pengunjung
+      - generic [ref=e253]:
+        - heading "Cara Pasang Iklan di IDN Ads" [level=2] [ref=e254]
+        - generic [ref=e255]:
+          - generic [ref=e256]:
+            - generic [ref=e257] [cursor=pointer]:
+              - generic [ref=e259]: "1"
+              - heading "Pilih Media" [level=3] [ref=e260]
+              - paragraph [ref=e261]: Tentukan portal berita dan jenis backlink yang paling cocok dengan calon pembeli bisnismu.
+            - generic [ref=e262] [cursor=pointer]:
+              - generic [ref=e263]: "2"
+              - heading "Buat Iklan" [level=3] [ref=e264]
+              - paragraph [ref=e265]: Tulis poin pentingnya saja. Iklan langsung disusun rapi dan siap terbit secara otomatis.
+            - generic [ref=e266] [cursor=pointer]:
+              - generic [ref=e267]: "3"
+              - heading "Iklan Terbit" [level=3] [ref=e268]
+              - paragraph [ref=e269]: Dalam hitungan jam, iklan terbit dan mulai menarik calon pembeli ke bisnismu.
+            - generic [ref=e270]:
+              - button [ref=e271] [cursor=pointer]:
+                - paragraph [ref=e272]: Lihat Demo
+              - button [ref=e273] [cursor=pointer]:
+                - paragraph [ref=e274]: Pasang Iklan
+          - generic [ref=e277]:
+            - paragraph [ref=e279]: Banyak pilihan portal berita
+            - generic [ref=e281]:
+              - img "IDN Times" [ref=e283]
+              - img "Popmama" [ref=e285]
+              - img "Popbela" [ref=e287]
+              - img "Fortune" [ref=e289]
+              - img "GGWP" [ref=e291]
+              - img "Duniaku" [ref=e293]
+              - img "Yummy" [ref=e295]
+            - paragraph [ref=e297]: Tambah Backlink
+            - generic [ref=e299]:
+              - paragraph [ref=e303]: Backlink
+              - paragraph [ref=e307]: No Follow Backlink
+            - generic [ref=e308]: Lanjutkan
+      - generic [ref=e315]:
+        - heading "Solusi Iklan Terbaik, Harga Terjangkau" [level=2] [ref=e317]
+        - generic [ref=e320]:
+          - generic [ref=e322]:
+            - paragraph [ref=e324]:
+              - text: Hanya Hari Ini
+              - generic [ref=e325]: "00 : 59 : 57"
+            - generic [ref=e326]:
+              - generic [ref=e327]:
+                - generic [ref=e328]:
+                  - generic [ref=e329]:
+                    - img "idntimes-regional" [ref=e330]
+                    - paragraph [ref=e332]: Lokal
+                  - paragraph [ref=e333]: Portal berita & hiburan Gen Z yang dukung komunitas lokal. Pas buat promosi bisnis yang lagi merintis.
+                - generic [ref=e334]:
+                  - paragraph [ref=e335]: Rp1.250.000
+                  - generic [ref=e336]:
+                    - paragraph [ref=e337]: Rp5.000.000
+                    - paragraph [ref=e339]: Hemat 75%
+                - generic [ref=e340]:
+                  - paragraph [ref=e341]: "Benefit:"
+                  - generic [ref=e342]:
+                    - paragraph [ref=e347]: 450.000+ pengguna aktif
+                    - paragraph [ref=e352]: Jangkau lebih dari 12 wilayah di Indonesia.
+                    - paragraph [ref=e357]: GRATIS tayang selamanya di IDN Times Lokal wilayah pilihanmu.
+              - button [ref=e359] [cursor=pointer]:
+                - paragraph [ref=e360]: Buat Iklan
+          - generic [ref=e362]:
+            - paragraph [ref=e364]:
+              - text: Hanya Hari Ini
+              - generic [ref=e365]: "00 : 59 : 57"
+            - generic [ref=e366]:
+              - generic [ref=e367]:
+                - generic [ref=e368]:
+                  - img "yummy" [ref=e370]
+                  - paragraph [ref=e371]: Tempat resep & tutorial masak paling lengkap. Cocok untuk promosi usaha kulinermu.
+                - generic [ref=e372]:
+                  - paragraph [ref=e373]: Rp1.600.000
+                  - generic [ref=e374]:
+                    - paragraph [ref=e375]: Rp4.000.000
+                    - paragraph [ref=e377]: Hemat 60%
+                - generic [ref=e378]:
+                  - paragraph [ref=e379]: "Benefit:"
+                  - generic [ref=e380]:
+                    - paragraph [ref=e385]: 6.000.000+ pengguna aktif
+                    - paragraph [ref=e390]: Tayang di berbagai top kategori Yummy.
+                    - paragraph [ref=e395]: GRATIS tayang selamanya di Yummy.
+              - button [ref=e397] [cursor=pointer]:
+                - paragraph [ref=e398]: Buat Iklan
+          - generic [ref=e400]:
+            - paragraph [ref=e402]:
+              - text: Hanya Hari Ini
+              - generic [ref=e403]: "00 : 59 : 57"
+            - generic [ref=e404]:
+              - generic [ref=e405]:
+                - generic [ref=e406]:
+                  - img "idntimes" [ref=e408]
+                  - paragraph [ref=e409]: Portal berita & hiburan dengan pembaca Gen Z terbanyak. Pas untuk promosi produk lagi ngetren.
+                - generic [ref=e410]:
+                  - paragraph [ref=e411]: Rp3.400.000
+                  - generic [ref=e412]:
+                    - paragraph [ref=e413]: Rp8.500.000
+                    - paragraph [ref=e415]: Hemat 60%
+                - generic [ref=e416]:
+                  - paragraph [ref=e417]: "Benefit:"
+                  - generic [ref=e418]:
+                    - paragraph [ref=e423]: 40.000.000+ pengguna aktif
+                    - paragraph [ref=e428]: Tayang di berbagai top kategori IDN Times.
+                    - paragraph [ref=e433]: GRATIS tayang selamanya di IDN Times.
+              - button [ref=e435] [cursor=pointer]:
+                - paragraph [ref=e436]: Buat Iklan
+          - generic [ref=e438]:
+            - paragraph [ref=e440]:
+              - text: Hanya Hari Ini
+              - generic [ref=e441]: "00 : 59 : 57"
+            - generic [ref=e442]:
+              - generic [ref=e443]:
+                - generic [ref=e444]:
+                  - img "popmama" [ref=e446]
+                  - paragraph [ref=e447]: Tips parenting & gaya hidup keluarga terbaru ada di sini. Yuk, bikin bisnismu dilihat orang tua muda.
+                - generic [ref=e448]:
+                  - paragraph [ref=e449]: Rp3.400.000
+                  - generic [ref=e450]:
+                    - paragraph [ref=e451]: Rp8.500.000
+                    - paragraph [ref=e453]: Hemat 60%
+                - generic [ref=e454]:
+                  - paragraph [ref=e455]: "Benefit:"
+                  - generic [ref=e456]:
+                    - paragraph [ref=e461]: 11.000.000+ pengguna aktif
+                    - paragraph [ref=e466]: Tayang di berbagai top kategori Popmama.
+                    - paragraph [ref=e471]: GRATIS tayang selamanya di Popmama.
+              - button [ref=e473] [cursor=pointer]:
+                - paragraph [ref=e474]: Buat Iklan
+          - generic [ref=e476]:
+            - paragraph [ref=e478]:
+              - text: Hanya Hari Ini
+              - generic [ref=e479]: "00 : 59 : 57"
+            - generic [ref=e480]:
+              - generic [ref=e481]:
+                - generic [ref=e482]:
+                  - img "popbela" [ref=e484]
+                  - paragraph [ref=e485]: Semua soal kecantikan & fashion terkini dibahas tuntas. Cocok menjangkau perempuan muda.
+                - generic [ref=e486]:
+                  - paragraph [ref=e487]: Rp3.400.000
+                  - generic [ref=e488]:
+                    - paragraph [ref=e489]: Rp8.500.000
+                    - paragraph [ref=e491]: Hemat 60%
+                - generic [ref=e492]:
+                  - paragraph [ref=e493]: "Benefit:"
+                  - generic [ref=e494]:
+                    - paragraph [ref=e499]: 9.000.000+ pengguna aktif
+                    - paragraph [ref=e504]: Tayang di berbagai top kategori Popbela.
+                    - paragraph [ref=e509]: GRATIS tayang selamanya di Popbela.
+              - button [ref=e511] [cursor=pointer]:
+                - paragraph [ref=e512]: Buat Iklan
+          - generic [ref=e514]:
+            - paragraph [ref=e516]:
+              - text: Hanya Hari Ini
+              - generic [ref=e517]: "00 : 59 : 57"
+            - generic [ref=e518]:
+              - generic [ref=e519]:
+                - generic [ref=e520]:
+                  - img "ggwp" [ref=e522]
+                  - paragraph [ref=e523]: Fokus penuh ke dunia esports & gaming. Pilihan terbaik promosi event gaming atau gear kompetisi biar makin seru.
+                - generic [ref=e524]:
+                  - paragraph [ref=e525]: Rp3.400.000
+                  - generic [ref=e526]:
+                    - paragraph [ref=e527]: Rp8.500.000
+                    - paragraph [ref=e529]: Hemat 60%
+                - generic [ref=e530]:
+                  - paragraph [ref=e531]: "Benefit:"
+                  - generic [ref=e532]:
+                    - paragraph [ref=e537]: 1.000.000+ pengguna aktif
+                    - paragraph [ref=e542]: Tayang di berbagai top kategori GGWP.
+                    - paragraph [ref=e547]: GRATIS tayang selamanya di GGWP.
+              - button [ref=e549] [cursor=pointer]:
+                - paragraph [ref=e550]: Buat Iklan
+          - generic [ref=e552]:
+            - paragraph [ref=e554]:
+              - text: Hanya Hari Ini
+              - generic [ref=e555]: "00 : 59 : 57"
+            - generic [ref=e556]:
+              - generic [ref=e557]:
+                - generic [ref=e558]:
+                  - img "duniaku" [ref=e560]
+                  - paragraph [ref=e561]: Pusat pencinta anime, pop culture, & teknologi berkumpul. Paling tepat untuk kenalkan event pop culture terbaru.
+                - generic [ref=e562]:
+                  - paragraph [ref=e563]: Rp3.400.000
+                  - generic [ref=e564]:
+                    - paragraph [ref=e565]: Rp8.500.000
+                    - paragraph [ref=e567]: Hemat 60%
+                - generic [ref=e568]:
+                  - paragraph [ref=e569]: "Benefit:"
+                  - generic [ref=e570]:
+                    - paragraph [ref=e575]: 6.000.000+ pengguna aktif
+                    - paragraph [ref=e580]: Tayang di berbagai top kategori Duniaku.
+                    - paragraph [ref=e585]: GRATIS tayang selamanya di Duniaku.
+              - button [ref=e587] [cursor=pointer]:
+                - paragraph [ref=e588]: Buat Iklan
+          - generic [ref=e590]:
+            - paragraph [ref=e592]:
+              - text: Hanya Hari Ini
+              - generic [ref=e593]: "00 : 59 : 57"
+            - generic [ref=e594]:
+              - generic [ref=e595]:
+                - generic [ref=e596]:
+                  - img "fortune" [ref=e598]
+                  - paragraph [ref=e599]: Portal bisnis & ekonomi nomor 1 untuk profesional. Pastikan bisnismu dikenal kalangan pengambil keputusan.
+                - generic [ref=e600]:
+                  - paragraph [ref=e601]: Rp10.000.000
+                  - generic [ref=e602]:
+                    - paragraph [ref=e603]: Rp18.000.000
+                    - paragraph [ref=e605]: Hemat 60%
+                - generic [ref=e606]:
+                  - paragraph [ref=e607]: "Benefit:"
+                  - generic [ref=e608]:
+                    - paragraph [ref=e613]: 1.500.000+ pengguna aktif
+                    - paragraph [ref=e618]: Tayang di berbagai top kategori Fortune.
+                    - paragraph [ref=e623]: GRATIS tayang selamanya di Fortune.
+              - button [ref=e625] [cursor=pointer]:
+                - paragraph [ref=e626]: Buat Iklan
+      - generic [ref=e639]:
+        - img "top line" [ref=e641]
+        - generic [ref=e646]:
+          - heading "Mereka Sudah Coba, Sekarang Giliran Bisnismu!" [level=3] [ref=e651]
+          - generic [ref=e654]:
+            - generic [ref=e656]:
+              - generic [ref=e657]:
+                - img "Testimoni Users Paw Space" [ref=e659]
+                - paragraph [ref=e660]: Pasang iklan gampang banget. Prosesnya cepat, iklannya juga langsung tayang. Fiturnya lengkap dan gampang dipahami. Cocok buat UMKM yang mau coba pasang iklan tanpa ribet.
+              - generic [ref=e665]:
+                - paragraph [ref=e666]: Dian R
+                - paragraph [ref=e667]: Owner Paw Space Bali
+            - generic [ref=e669]:
+              - generic [ref=e670]:
+                - img "Testimoni Users Degree Story" [ref=e672]
+                - paragraph [ref=e673]: Layanannya ngebantu banget buat UMKM berkembang. Harganya pas di kantong dan cocok buat ngenalin bisnis ke lebih banyak orang lewat iklan.
+              - generic [ref=e674]:
+                - img "Dhika Gitamahendra" [ref=e676]
+                - generic [ref=e677]:
+                  - paragraph [ref=e678]: Dhika Gitamahendra
+                  - paragraph [ref=e679]: Owner Degree Story
+            - generic [ref=e681]:
+              - generic [ref=e682]:
+                - img "Testimoni Users One Machinery" [ref=e684]
+                - paragraph [ref=e685]: Keren banget! Iklannya langsung diperbaiki otomatis jadi serba cepat, tanpa menunggu lama. Good job IDN Ads. Puas banget pasang iklan di sini
+              - generic [ref=e690]:
+                - paragraph [ref=e691]: Dekky Tanoyo
+                - paragraph [ref=e692]: Owner One Machinery
+            - generic [ref=e694]:
+              - generic [ref=e695]:
+                - img "Testimoni Users Raja Komen" [ref=e697]
+                - paragraph [ref=e698]: Saya pengguna banyak layanan iklan. Menurut saya, pasang iklan di IDN Ads mudah dan cepat. Tampilannya bagus, tulisannya besar-besar jadi mudah dibaca. Upload materi juga gampang. smooth banget.
+              - generic [ref=e699]:
+                - img "Dr. Tonton Taufik" [ref=e701]
+                - generic [ref=e702]:
+                  - paragraph [ref=e703]: Dr. Tonton Taufik
+                  - paragraph [ref=e704]: Owner RajaKomen.com
+        - img "bottom line" [ref=e711]
+      - generic [ref=e719]:
+        - generic [ref=e720]:
+          - generic [ref=e722]:
+            - paragraph [ref=e724]: "00"
+            - paragraph [ref=e725]: ":"
+            - paragraph [ref=e727]: "59"
+            - paragraph [ref=e728]: ":"
+            - paragraph [ref=e730]: "57"
+          - generic [ref=e731]:
+            - heading "Penawaran Terbatas!!" [level=2] [ref=e732]
+            - generic [ref=e733]:
+              - heading "Iklan langsung terbit HARI INI." [level=3] [ref=e737]
+              - heading "Dibantu sampai bisa via WhatsApp." [level=3] [ref=e741]
+              - heading "Iklan muncul di pencarian AI & Google." [level=3] [ref=e745]
+            - generic [ref=e746]:
+              - paragraph [ref=e747]: Rp1.250.000
+              - generic [ref=e748]:
+                - paragraph [ref=e749]: Rp5.000.000
+                - paragraph [ref=e751]: Hemat 75%
+            - button [ref=e753] [cursor=pointer]:
+              - paragraph [ref=e754]: Ambil Penawaran Sekarang
+        - img "Limited Offer" [ref=e756]
+      - article [ref=e759]:
+        - generic [ref=e760]:
+          - generic [ref=e761]:
+            - heading "Pasang Iklan Lebih Mudah Lewat IDN Ads, Mulai dari 1 Juta!" [level=2] [ref=e762]
+            - paragraph [ref=e765]:
+              - text: Ingin menjangkau audiens lebih luas dan efektif? Kini, kamu bisa pasang iklan artikel promosi sendiri di
+              - strong [ref=e766]: IDN
+              - text: lewat
+              - strong [ref=e767]: IDN Ads
+              - text: sebuah layanan iklan digital yang dirancang agar siapa pun bisa beriklan secara mandiri, tanpa ribet.
+          - generic [ref=e768]:
+            - heading "Apa Itu IDN Ads?" [level=2] [ref=e769]
+            - paragraph [ref=e772]:
+              - text: IDN Ads merupakan platform self-serve advertising dari
+              - strong [ref=e773]: IDN
+              - text: ", yang memungkinkan siapapun, mulai dari bisnis kecil, UMKM, startup, hingga brand besar, untuk memasang iklan secara mandiri tanpa proses yang berbelit atau menunggu komunikasi panjang dengan tim sales. Melalui pendekatan modern dalam dunia digital advertising,"
+              - strong [ref=e774]: layanan pasang iklan online atau pasang iklan digital
+              - text: ini membantu pengiklan menayangkan artikel promosi secara cepat, mudah, dan efisien di berbagai media premium IDN seperti
+              - strong [ref=e775]: IDN Times, Popbela, Popmama, Duniaku, Fortune Indonesia, Yummy,
+              - text: hingga
+              - strong [ref=e776]: GGWP.
+            - button "Lihat lebih banyak" [ref=e777] [cursor=pointer]
+          - generic [ref=e782]:
+            - heading "Mengapa Layanan Pasang Iklan Online Semakin Dibutuhkan?" [level=2] [ref=e783]
+            - paragraph [ref=e786]: "Di era digital saat ini, banyak pemilik bisnis ingin beriklan secara cepat dan mandiri tanpa harus melalui proses panjang. Berikut beberapa alasan mengapa model self-serve seperti IDN Ads semakin populer:"
+            - button "Lihat lebih banyak" [ref=e787] [cursor=pointer]
+          - generic [ref=e792]:
+            - heading "Keunggulan IDN Ads Dibandingkan Platform Pasang Iklan Online Lainnya" [level=2] [ref=e793]
+            - paragraph [ref=e796]: "Di era digital saat ini, banyak pemilik bisnis ingin beriklan secara cepat dan mandiri tanpa harus melalui proses panjang. Berikut beberapa alasan mengapa model self-serve seperti IDN Ads semakin populer:"
+            - button "Lihat lebih banyak" [ref=e797] [cursor=pointer]
+          - generic [ref=e802]:
+            - heading "Kapan Bisnis Perlu Menggunakan Layanan Pasang Iklan Online?" [level=2] [ref=e803]
+            - generic [ref=e805]:
+              - paragraph [ref=e806]: "Layanan pasang iklan online sangat cocok digunakan dalam situasi berikut:"
+              - list [ref=e807]:
+                - listitem [ref=e808]: Saat ingin cepat menayangkan iklan tanpa proses manual yang panjang
+                - listitem [ref=e809]: Ketika anggaran terbatas namun ingin tampil di media kredibel
+            - button "Lihat lebih banyak" [ref=e810] [cursor=pointer]
+          - generic [ref=e815]:
+            - heading "Manfaat Layanan Pasang Iklan Online IDN Ads untuk Bisnis" [level=2] [ref=e816]
+            - generic [ref=e818]:
+              - paragraph [ref=e819]: "Berikut manfaat yang akan dirasakan oleh pengiklan yang menggunakan platform ini:"
+              - generic [ref=e820]:
+                - generic [ref=e821]:
+                  - heading "1. Meningkatkan Awareness Brand" [level=3] [ref=e822]
+                  - paragraph [ref=e823]: Artikel promosi memberikan ruang yang lebih panjang untuk menceritakan produk atau layanan Anda.
+                - generic [ref=e824]:
+                  - heading "2. Meningkatkan Kredibilitas" [level=3] [ref=e825]
+                  - paragraph [ref=e826]: Tampil di media besar seperti IDN Times menambah rasa percaya dari calon pelanggan.
+            - button "Lihat lebih banyak" [ref=e827] [cursor=pointer]
+          - generic [ref=e832]:
+            - heading "Kenapa Harus Pasang Iklan di IDN Ads?" [level=2] [ref=e833]
+            - list [ref=e836]:
+              - listitem [ref=e837]: "Jangkauan Luas & Relevan: IDN memiliki lebih dari 80 juta pengunjung. Iklan kamu akan tampil di salah satu dari 10 media berita yang dipercaya oleh pengguna dari seluruh Indonesia."
+              - listitem [ref=e838]: "Iklan Digital: Format iklan menyatu dengan konten, meningkatkan engagement dan brand awareness."
+            - button "Lihat lebih banyak" [ref=e839] [cursor=pointer]
+          - generic [ref=e844]:
+            - heading "Siapa yang Cocok Menggunakan Layanan Pasang Iklan Online IDN Ads?" [level=2] [ref=e845]
+            - paragraph [ref=e848]: UMKM, pebisnis online, digital marketer, freelancer semua bisa memanfaatkan layanan iklan mandiri ini untuk menjangkau audiens secara efektif dan cepat.
+          - generic [ref=e849]:
+            - heading "Cara Pasang Iklan Online di IDN Ads" [level=2] [ref=e850]
+            - list [ref=e853]:
+              - listitem [ref=e854]:
+                - text: Kunjungi laman
+                - link "https://ads.idn.media/buat-iklan/tujuan-iklan" [ref=e855] [cursor=pointer]:
+                  - /url: https://ads.idn.media/buat-iklan/tujuan-iklan
+              - listitem [ref=e856]: Buat akun IDN Connect atau masuk dengan akun lamamu.
+              - listitem [ref=e857]: Tentukan tujuan iklan, detail iklan, dan tampilan iklan.
+              - listitem [ref=e858]: Lakukan pembayaran menggunakan IDN Gold.
+              - listitem [ref=e859]: Iklan artikel promosi siap terbit dalam hitungan jam.
+            - button "Lihat lebih banyak" [ref=e860] [cursor=pointer]
+          - generic [ref=e865]:
+            - heading "Yuk, Pasang Iklan Online untuk Bisnismu di IDN Ads Sekarang Juga!" [level=2] [ref=e866]
+            - paragraph [ref=e869]: Mulai dari Rp1.000.000, kamu bisa beriklan di IDN Times dan di seluruh jaringan media IDN. Mudah, murah, cepat, dan transparan!
+    - contentinfo [ref=e871]:
+      - generic [ref=e873]:
+        - generic [ref=e874]:
+          - generic [ref=e875]:
+            - link [ref=e877] [cursor=pointer]:
+              - /url: /
+              - img "logo-footer" [ref=e878]
+            - paragraph [ref=e879]: Layanan iklan mandiri dari IDN yang memungkinkan bisnis mempromosikan usahanya lewat artikel promosi dengan harga terjangkau.
+          - generic [ref=e880]:
+            - generic [ref=e881]:
+              - generic [ref=e882]:
+                - paragraph [ref=e883]: IDN Ads
+                - generic [ref=e884]:
+                  - link [ref=e886] [cursor=pointer]:
+                    - /url: /tentang-kami
+                    - paragraph [ref=e887]: Tentang Kami
+                  - paragraph [ref=e889] [cursor=pointer]: Cara Beriklan
+                  - link [ref=e891] [cursor=pointer]:
+                    - /url: /mitra
+                    - paragraph [ref=e892]: Mitra IDN Ads
+                  - link [ref=e894] [cursor=pointer]:
+                    - /url: /syarat-ketentuan
+                    - paragraph [ref=e895]: Syarat & Ketentuan
+                  - link [ref=e897] [cursor=pointer]:
+                    - /url: /bantuan
+                    - paragraph [ref=e898]: Bantuan
+                  - link [ref=e900] [cursor=pointer]:
+                    - /url: https://ads.idn.media/products
+                    - paragraph [ref=e901]: Produk Lainnya
+              - generic [ref=e902]:
+                - paragraph [ref=e903]: Jaringan Media
+                - generic [ref=e904]:
+                  - link [ref=e906] [cursor=pointer]:
+                    - /url: https://www.idntimes.com/
+                    - paragraph [ref=e907]: IDN Times
+                  - link [ref=e909] [cursor=pointer]:
+                    - /url: https://www.popmama.com/
+                    - paragraph [ref=e910]: Popmama
+                  - link [ref=e912] [cursor=pointer]:
+                    - /url: https://www.popbela.com/
+                    - paragraph [ref=e913]: Popbela
+                  - link [ref=e915] [cursor=pointer]:
+                    - /url: https://www.duniaku.idntimes.com/
+                    - paragraph [ref=e916]: Duniaku
+                  - link [ref=e918] [cursor=pointer]:
+                    - /url: https://www.ggwp.id/
+                    - paragraph [ref=e919]: GGWP
+                  - link [ref=e921] [cursor=pointer]:
+                    - /url: https://www.fortune.com/
+                    - paragraph [ref=e922]: Fortune
+                  - link [ref=e924] [cursor=pointer]:
+                    - /url: https://www.yummy.co.id/
+                    - paragraph [ref=e925]: Yummy
+            - generic [ref=e926]:
+              - generic [ref=e927]:
+                - paragraph [ref=e928]: Hubungi
+                - generic [ref=e929]:
+                  - link [ref=e930] [cursor=pointer]:
+                    - /url: mailto:idn.ads@idntimes.com
+                    - paragraph [ref=e937]: idn.ads@idntimes.com
+                  - link [ref=e938] [cursor=pointer]:
+                    - /url: tel:+6283843870483
+                    - paragraph [ref=e945]: +62 8384 3870 483
+              - generic [ref=e946]:
+                - paragraph [ref=e947]: Ikuti
+                - generic [ref=e948]:
+                  - link [ref=e949] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/lokal-berdaya/
+                    - paragraph [ref=e956]: IDN Ads
+                  - link [ref=e957] [cursor=pointer]:
+                    - /url: https://www.instagram.com/lokal.berdaya/
+                    - paragraph [ref=e964]: IDN Ads
+                  - link [ref=e965] [cursor=pointer]:
+                    - /url: https://www.threads.com/@lokal.berdaya?igshid=NTc4MTIwNjQ2YQ==
+                    - paragraph [ref=e972]: IDN Ads
+        - generic [ref=e974]:
+          - paragraph [ref=e975]: © 2026 IDN Ads - By
+          - img "logo IDN" [ref=e976]
+  - generic:
+    - region "Notifications-top"
+    - region "Notifications-top-left"
+    - region "Notifications-top-right"
+    - region "Notifications-bottom-left"
+    - region "Notifications-bottom"
+    - region "Notifications-bottom-right"
+  - iframe [ref=e977]:
+    - button "Open messaging window" [ref=f2e5] [cursor=pointer]
